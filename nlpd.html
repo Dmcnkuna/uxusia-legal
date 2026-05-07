@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>nLPD — Uxusia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: #08122b;
+      color: #ffffff;
+      min-height: 100vh;
+    }
+    header {
+      background: #08122b;
+      border-bottom: 1px solid rgba(197,160,33,0.25);
+      padding: 20px;
+      text-align: center;
+    }
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 26px;
+      color: #c5a021;
+      letter-spacing: 1px;
+    }
+    .logo span { color: #002efe; }
+    main {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 40px 20px 60px;
+    }
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      color: #c5a021;
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      font-size: 15px;
+      color: rgba(255,255,255,0.5);
+      margin-bottom: 40px;
+    }
+    h2 {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      color: #c5a021;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin: 32px 0 10px;
+    }
+    p {
+      font-size: 15px;
+      line-height: 1.7;
+      color: rgba(255,255,255,0.8);
+      margin-bottom: 12px;
+    }
+    ul {
+      margin: 0 0 12px 20px;
+    }
+    li {
+      font-size: 15px;
+      line-height: 1.7;
+      color: rgba(255,255,255,0.8);
+      margin-bottom: 6px;
+    }
+    .compare-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin: 16px 0;
+    }
+    .compare-card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 10px;
+      padding: 16px;
+    }
+    .compare-card h3 {
+      font-size: 14px;
+      font-weight: 600;
+      color: #c5a021;
+      margin-bottom: 10px;
+    }
+    .compare-card p {
+      font-size: 13px;
+      margin-bottom: 0;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(197,160,33,0.15);
+      border: 1px solid rgba(197,160,33,0.4);
+      border-radius: 6px;
+      padding: 4px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #c5a021;
+      margin-bottom: 16px;
+    }
+    a { color: #c5a021; text-decoration: underline; }
+    .authority-box {
+      background: rgba(0,46,254,0.1);
+      border: 1px solid rgba(0,46,254,0.3);
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin-top: 20px;
+    }
+    .authority-box p { font-size: 14px; margin-bottom: 6px; }
+    .authority-box p:last-child { margin-bottom: 0; }
+    hr {
+      border: none;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      margin: 32px 0 0;
+    }
+    footer {
+      background: #08122b;
+      border-top: 1px solid rgba(197,160,33,0.15);
+      text-align: center;
+      padding: 20px;
+      font-size: 13px;
+      color: rgba(255,255,255,0.35);
+    }
+    @media (max-width: 500px) {
+      .compare-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Ux<span>u</span>sia</div>
+</header>
+
+<main>
+  <h1>nLPD — Nouvelle loi sur la protection des données</h1>
+  <p class="subtitle">En vigueur depuis le 1er septembre 2023 en Suisse</p>
+
+  <h2>Qu'est-ce que la nLPD ?</h2>
+  <p>
+    La <strong>nouvelle Loi fédérale sur la Protection des Données (nLPD)</strong>
+    est entrée en vigueur le <strong>1er septembre 2023</strong> en Suisse. Elle remplace
+    l'ancienne LPD de 1992 et modernise le cadre de protection des données personnelles
+    pour répondre aux défis du numérique et s'aligner sur les standards européens.
+  </p>
+  <p>
+    La nLPD renforce les droits des personnes concernées, accroît les obligations
+    des entreprises qui traitent des données, et introduit de nouvelles sanctions
+    en cas de violation.
+  </p>
+
+  <h2>Différences entre RGPD et nLPD</h2>
+  <div class="compare-grid">
+    <div class="compare-card">
+      <h3>RGPD (Union Européenne)</h3>
+      <p>S'applique aux entreprises traitant des données de résidents européens, quelle que soit leur localisation. Sanctions jusqu'à 4% du CA mondial. Obligation de DPO pour certaines structures.</p>
+    </div>
+    <div class="compare-card">
+      <h3>nLPD (Suisse)</h3>
+      <p>S'applique en Suisse. Sanctions pénales jusqu'à CHF 250 000 sur les personnes physiques. Accent mis sur la transparence, le consentement et les droits individuels. Pas d'obligation systématique de DPO.</p>
+    </div>
+  </div>
+  <p>
+    Pour Uxusia, opérant entre la France (Haute-Savoie) et la Suisse,
+    nous appliquons les principes les plus protecteurs des deux législations.
+  </p>
+
+  <h2>Engagements Uxusia pour toutes ses verticales</h2>
+  <div class="badge">Hypothèque · LAMal · 3e Pilier · Téléphonie · Immobilier</div>
+  <ul>
+    <li><strong>Consentement explicite</strong> : aucun traitement sans votre accord préalable, matérialisé par une case à cocher sur chaque formulaire</li>
+    <li><strong>Finalité déterminée</strong> : vos données ne servent qu'à la mise en relation avec un conseiller partenaire agréé</li>
+    <li><strong>Minimisation des données</strong> : nous ne collectons que ce qui est strictement nécessaire à votre dossier</li>
+    <li><strong>Durée limitée</strong> : suppression automatique après 30 jours</li>
+    <li><strong>Pas de revente</strong> : vos données ne sont jamais cédées à des tiers à des fins commerciales</li>
+    <li><strong>Sécurité</strong> : chiffrement SSL et stockage sécurisé via EspoCRM</li>
+    <li><strong>Transparence</strong> : politique de confidentialité accessible depuis chaque page</li>
+  </ul>
+
+  <h2>Vos droits selon la nLPD</h2>
+  <ul>
+    <li><strong>Droit d'information</strong> : savoir quelles données nous détenons sur vous</li>
+    <li><strong>Droit d'accès</strong> : obtenir une copie de vos données</li>
+    <li><strong>Droit de rectification</strong> : corriger des données inexactes</li>
+    <li><strong>Droit de suppression</strong> : demander l'effacement de vos données</li>
+    <li><strong>Droit d'opposition</strong> : vous opposer à certains traitements</li>
+    <li><strong>Droit à la portabilité</strong> : recevoir vos données dans un format structuré</li>
+  </ul>
+  <p>
+    Pour exercer l'un de ces droits, contactez-nous directement par WhatsApp :
+    <a href="https://wa.me/41772041522">+41 77 204 15 22</a>. Réponse garantie sous 72h.
+  </p>
+
+  <h2>Autorité de surveillance</h2>
+  <div class="authority-box">
+    <p><strong>Préposé fédéral à la protection des données et à la transparence (PFPDT)</strong></p>
+    <p>Site officiel : <a href="https://www.edoeb.admin.ch" target="_blank" rel="noopener">www.edoeb.admin.ch</a></p>
+    <p>Vous pouvez déposer une réclamation auprès du PFPDT si vous estimez que vos droits ne sont pas respectés.</p>
+  </div>
+
+  <hr>
+</main>
+
+<footer>
+  © 2026 Uxusia — Toutes verticales
+</footer>
+
+</body>
+</html>
